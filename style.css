@@ -1103,4 +1103,10 @@ h2 {
     width: 65px;
     height: 58px;
   }
+
+  .form-success {
+  color: #1f7a4d;
+  font-weight: 600;
+  margin-top: 12px;
+}
 }
