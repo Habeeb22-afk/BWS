@@ -13,6 +13,12 @@
 </head>
 
 <body>
+  <!-- Free consultation banner (shows once the Google Form link is set at the bottom of this file) -->
+  <div class="promo-bar" data-consult hidden>
+    <span>Not sure where to start?</span>
+    <a class="promo-btn" data-consult-link target="_blank" rel="noopener">Get a free consultation now! ↗</a>
+  </div>
+
   <!-- Navbar header -->
   <header class="site-header">
     <a class="brand" href="#home"><img class="brand-logo" src="assets/bonjour-with-sammie-logo.jpg" alt="Bonjour with Sammie logo"></a>
@@ -173,10 +179,9 @@
     <small class="copyright">© <span id="year"></span> Bonjour with Sammie. All rights reserved.</small>
   </footer>
 
+  <!-- Floating free-consultation button (appears after you scroll down) -->
+  <a class="float-cta" data-consult data-consult-link target="_blank" rel="noopener" hidden>Get a free consultation now! ↗</a>
+
   <script src="script.js"></script>
 </body>
 </html>
-
-
-
-

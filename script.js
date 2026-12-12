@@ -1,3 +1,6 @@
+
+const CONSULTATION_FORM_URL = "https://forms.gle/RHPfSVEtL5oCeGhDA";
+
 const form = document.getElementById("enquiryForm");
 const menuToggle = document.getElementById("menuToggle");
 const nav = document.getElementById("nav");
@@ -67,3 +70,25 @@ form.addEventListener("submit", async event => {
 });
 
 document.getElementById("year").textContent = new Date().getFullYear();
+
+
+/* ==========================================================================
+   Free consultation: show the buttons and point them to the Google Form
+   ========================================================================== */
+if (CONSULTATION_FORM_URL) {
+  document.querySelectorAll("[data-consult]").forEach(el => { el.hidden = false; });
+  document.querySelectorAll("[data-consult-link]").forEach(a => { a.href = CONSULTATION_FORM_URL; });
+
+  // Floating button: visible after scrolling down, hidden once the enquiry form section is reached
+  const floatCta = document.querySelector(".float-cta");
+  const contact = document.getElementById("contact");
+
+  function updateFloatCta() {
+    const nearContact = contact.getBoundingClientRect().top < window.innerHeight - 100;
+    floatCta.classList.toggle("show", window.scrollY > 500 && !nearContact);
+  }
+
+  window.addEventListener("scroll", updateFloatCta, { passive: true });
+  window.addEventListener("resize", updateFloatCta);
+  updateFloatCta();
+}
