@@ -1,4 +1,3 @@
-
 const CONSULTATION_FORM_URL = "https://forms.gle/RHPfSVEtL5oCeGhDA";
 
 const form = document.getElementById("enquiryForm");
@@ -51,13 +50,13 @@ form.addEventListener("submit", async event => {
   button.textContent = "Sending...";
 
   try {
-    const response = await fetch("/", {
+    const response = await fetch("https://api.web3forms.com/submit", {
       method: "POST",
-      headers: { "Content-Type": "application/x-www-form-urlencoded" },
-      body: new URLSearchParams(new FormData(form)).toString()
+      body: new FormData(form)
     });
+    const result = await response.json();
 
-    if (!response.ok) throw new Error("Submission failed");
+    if (!response.ok || !result.success) throw new Error("Submission failed");
 
     form.reset();
     success.textContent = "Thank you! Bonjour with Sammie will be in touch shortly.";

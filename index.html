@@ -122,52 +122,57 @@
         <div class="contact-detail"><span>☏</span><div><small>CALL US</small><a href="tel:+2348174233424">+234 817 423 3424</a></div></div>
       </div>
 
-      <form class="enquiry-form" id="enquiryForm" name="enquiry" method="POST" data-netlify="true" netlify-honeypot="bot-field">
-        <input type="hidden" name="form-name" value="enquiry">
-        <p style="display:none"><label>Don't fill this out: <input name="bot-field"></label></p>
+     <form class="enquiry-form" id="enquiryForm">
+           <!-- Web3Forms settings -->
+        <input type="hidden" name="access_key" value="10e662df-3aa0-49cc-8a01-765954d15d36">
+        <input type="hidden" name="subject" value="New enquiry from Bonjour with Sammie">
+        <input type="hidden" name="from_name" value="BWS Website">
+        <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
 
         <p class="form-kicker">FREE CONSULTATION</p>
-        <h3>Tell us about yourself</h3>
+       <h3>Tell us about yourself</h3>
 
-        <label for="fullName">Your full name</label>
-        <input id="fullName" name="fullName" type="text" placeholder="Enter your full name" required>
+       <label for="fullName">Your full name</label>
+       <input id="fullName" name="Full name" type="text" placeholder="Enter your full name" required>
 
-        <label for="phone">Phone / WhatsApp number</label>
-        <input id="phone" name="phone" type="tel" placeholder="e.g. 0803 000 0000" required>
+       <label for="phone">Phone / WhatsApp number</label>
+       <input id="phone" name="Phone" type="tel" placeholder="e.g. 0803 000 0000" required>
 
-        <label for="level">Current French level</label>
-        <select id="level" name="level" required>
-          <option value="">Choose your level</option>
-          <option>Complete beginner</option>
-          <option>Beginner (A1–A2)</option>
-          <option>Intermediate (B1–B2)</option>
-          <option>Preparing for DELF / TCF</option>
-          <option>Not sure yet</option>
-        </select>
+      <label for="level">Current French level</label>
+       <select id="level" name="French level" required>
+       <option value="">Choose your level</option>
+      <option>Complete beginner</option>
+      <option>Beginner (A1–A2)</option>
+      <option>Intermediate (B1–B2)</option>
+      <option>Preparing for DELF / TCF</option>
+      <option>Not sure yet</option>
+    </select>
 
-        <label for="course">Course of interest</label>
-        <select id="course" name="course" required>
-          <option value="">Choose an area</option>
-          <option>French from scratch</option>
-          <option>Everyday conversation</option>
-          <option>Grammar and vocabulary</option>
-          <option>DELF A1–B2 / TCF exam preparation</option>
-          <option>French for travel</option>
-          <option>French–English interpreting</option>
-          <option>General French lessons</option>
-        </select>
+    <label for="course">Course of interest</label>
+    <select id="course" name="Course of interest" required>
+      <option value="">Choose an area</option>
+     <option>French from scratch</option>
+      <option>Everyday conversation</option>
+     <option>Grammar and vocabulary</option>
+        <option>DELF A1–B2 / TCF exam preparation</option>
+    <option>French for travel</option>
+    <option>French–English interpreting</option>
+    <option>General French lessons</option>
+  </select>
 
-        <label for="availability">Preferred days / time</label>
-        <input id="availability" name="availability" type="text" placeholder="e.g. Weekday evenings" required>
+  <label for="availability">Preferred days / time</label>
+  <input id="availability" name="Preferred days/time" type="text" placeholder="e.g. Weekday evenings" required>
 
-        <label for="goal">Who are the lessons for? <span>(optional)</span></label>
-        <textarea id="goal" name="goal" rows="3" placeholder="e.g. For myself / my child"></textarea>
+  <label for="goal">Who are the lessons for? <span>(optional)</span></label>
+  <textarea id="goal" name="Lessons are for" rows="3" placeholder="e.g. For myself / my child"></textarea>
 
-        <button class="button button-primary form-button" type="submit">Send enquiry <span>↗</span></button>
-        <p class="form-note">Your details are sent only to Bonjour with Sammie.</p>
-        <p class="form-error" id="formError" role="alert"></p>
-        <p class="form-success" id="formSuccess" role="status"></p>
-      </form>
+  <button class="button button-primary form-button" type="submit">Send enquiry <span>↗</span></button>
+  <p class="form-note">Your details are sent only to Bonjour with Sammie.</p>
+  <p class="form-error" id="formError" role="alert"></p>
+  <p class="form-success" id="formSuccess" role="status"></p>
+</form>
+
+
     </section>
   </main>
 
